@@ -7,7 +7,6 @@
 ## ER Diagram
 
 ```mermaid
-ERDiagram
   channels
   messages ||--o{ tenant_message_settings : "response_message_id"
   friends ||--o{ webhook_raw_logs : "friend_id"
